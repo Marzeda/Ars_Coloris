@@ -29,7 +29,7 @@ function Contact() {
                 <p>
                     <strong>Adres e-mail:</strong>{" "}
                     <a href="mailto:agnieszka_szelech@wp.pl">
-                        agnieszka_szelech@wp.pl
+                        arscoloris.art@gmail.com
                     </a>
                 </p>
             </div>
